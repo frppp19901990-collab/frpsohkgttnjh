@@ -1,0 +1,9 @@
+Integrate database for user and record management
+
+Replaced in-memory storage with a PostgreSQL database using Drizzle ORM for user and record data persistence. Updated server configuration to use the database connection string and modified storage methods to interact with the new database schema.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: cc7541f6-2a72-465a-bbcb-45e1e57186b2
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 5f5fdd10-9fac-410c-b107-75023aa98399
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/41a194cb-8a57-4884-ab86-3d4c014cd8f3/cc7541f6-2a72-465a-bbcb-45e1e57186b2/nEzMlKT
